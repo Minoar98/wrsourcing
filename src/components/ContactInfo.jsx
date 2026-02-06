@@ -20,7 +20,7 @@ const ContactInfo = () => {
           </div>
           <div>
             <h4 className="font-semibold mb-1">Phone</h4>
-            <p className="text-gray-400">+88 01715 254277</p>
+            <p className="text-gray-400">+88 01410254277</p>
           </div>
         </div>
 
@@ -41,7 +41,7 @@ const ContactInfo = () => {
           <div>
             <h4 className="font-semibold mb-1">Address</h4>
             <p className="text-gray-400">
-              HOUSE - 100, ROAD-15, SECTOR -14, UTTARA, <br />
+              House#139, Road # 13, Sector#10, UTTARA, <br />
               DHAKA-1230, BANGLADESH
             </p>
           </div>
